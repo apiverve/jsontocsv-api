@@ -69,7 +69,8 @@ namespace APIVerve.API.JSONtoCSVConverter
         {
             { "json", new ValidationRule { Type = "array", Required = true } },
             { "delimiter", new ValidationRule { Type = "string", Required = false } },
-            { "include_header", new ValidationRule { Type = "boolean", Required = false } }
+            { "include_header", new ValidationRule { Type = "boolean", Required = false } },
+            { "flatten", new ValidationRule { Type = "boolean", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>

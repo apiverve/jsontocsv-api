@@ -27,5 +27,11 @@ namespace APIVerve.API.JSONtoCSVConverter
         /// </summary>
         [JsonProperty("include_header")]
         public bool? Include_header { get; set; }
+
+        /// <summary>
+        /// Flatten nested objects into dot-path columns such as customer.address.city instead of writing them as JSON in one cell (default: false)
+        /// </summary>
+        [JsonProperty("flatten")]
+        public bool? Flatten { get; set; }
     }
 }

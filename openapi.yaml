@@ -78,6 +78,12 @@ paths:
                   description: >-
                     Whether to include column headers in the output (default:
                     true)
+                flatten:
+                  type: boolean
+                  description: >-
+                    Flatten nested objects into dot-path columns such as
+                    customer.address.city instead of writing them as JSON in one
+                    cell (default: false)
               required:
                 - json
 components:

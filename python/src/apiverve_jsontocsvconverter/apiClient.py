@@ -26,7 +26,8 @@ class JsontocsvAPIClient:
     VALIDATION_RULES = {
         "json": {"type": "array", "required": True},
         "delimiter": {"type": "string", "required": False, "default": ","},
-        "include_header": {"type": "boolean", "required": False, "default": True}
+        "include_header": {"type": "boolean", "required": False, "default": True},
+        "flatten": {"type": "boolean", "required": False, "default": False}
     }
 
     # Format validation patterns

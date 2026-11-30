@@ -36,7 +36,8 @@ class Client
     private const VALIDATION_RULES = [
         'json' => ['type' => 'array', 'required' => true],
         'delimiter' => ['type' => 'string', 'required' => false],
-        'include_header' => ['type' => 'boolean', 'required' => false]
+        'include_header' => ['type' => 'boolean', 'required' => false],
+        'flatten' => ['type' => 'boolean', 'required' => false]
     ];
 
     /**

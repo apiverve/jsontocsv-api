@@ -52,6 +52,7 @@ final _formatPatterns = {
 /// * [json] (required) - The JSON array to convert to CSV (must be array of objects)
 /// * [delimiter] - The delimiter to use in the CSV
 /// * [includeHeader] - Whether to include column headers in the output (default: true)
+/// * [flatten] - Flatten nested objects into dot-path columns such as customer.address.city instead of writing them as JSON in one cell (default: false)
 class JsontocsvClient {
   final String apiKey;
   final String baseUrl;
@@ -62,6 +63,7 @@ class JsontocsvClient {
     'json': ValidationRule(type: 'array', required: true),
     'delimiter': ValidationRule(type: 'string', required: false),
     'include_header': ValidationRule(type: 'boolean', required: false),
+    'flatten': ValidationRule(type: 'boolean', required: false),
   };
 
   JsontocsvClient(this.apiKey, {

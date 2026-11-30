@@ -30,7 +30,7 @@ class jsontocsvWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/jsontocsv';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"json":{"type":"array","required":true},"delimiter":{"type":"string","required":false,"default":","},"include_header":{"type":"boolean","required":false,"default":true}};
+        this.validationRules = {"json":{"type":"array","required":true},"delimiter":{"type":"string","required":false,"default":","},"include_header":{"type":"boolean","required":false,"default":true},"flatten":{"type":"boolean","required":false,"default":false}};
     }
 
     /**

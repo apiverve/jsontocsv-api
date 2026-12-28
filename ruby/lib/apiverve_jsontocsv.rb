@@ -4,6 +4,6 @@ require_relative "apiverve_jsontocsv/client"
 
 module APIVerve
   module Jsontocsv
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
